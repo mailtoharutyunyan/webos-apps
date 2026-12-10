@@ -105,8 +105,6 @@ https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011
 #EXTINF:-1 tvg-id="CineSony.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/f4ed51585ae809e2.png" group-title="Movies: English",Cine Sony (720p)
 http://186.148.196.82:8001/play/a0a4
-#EXTINF:-1 tvg-id="Cinema.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/b599da4e29d318eb.png" group-title="Movies: Russian",Cinema (Russia) (1080p)
-https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/67cce49f8f488b1c.png" group-title="Movies: English",CinemaWorld Vietnam (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="Cinemax.us@West" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/8bccedde61ed6747.png" group-title="Movies: English",Cinemax (United States) West (720p)
@@ -121,10 +119,8 @@ http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 https://jmp2.uk/plu-61f33318210549000806a530.m3u8
 #EXTINF:-1 tvg-id="ClassicMoviesChannel.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/d7697b7232a7b8f5.png" group-title="Movies: English",Classic Movies Channel
 https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
-#EXTINF:-1 tvg-id="Domkino.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/ce992684f60561a7.png" group-title="Movies: Russian",Dom kino (1080p)
-https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Dorama.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/728a10a592801505.png" group-title="Movies: Russian",Dorama (1080p)
-https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Dorama.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/728a10a592801505.png" group-title="Movies: Russian",Dorama (576p)
+https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="DUST.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/65817fa4f5cde54f.png" group-title="Movies: English",DUST (1080p)
 https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusAction.pl@HD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/66bdf9229116ad8e.png" group-title="Movies: English",FILMBOX+ Action (720p)
@@ -171,26 +167,20 @@ https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 http://23.237.104.106:8080/USA_IFC/index.m3u8
 #EXTINF:-1 tvg-id="iFilmEnglish.ir@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/7e0b7c87877ae995.png" group-title="Movies: English",iFilm English
 https://live.presstv.co.uk/hls/ifilmen.m3u8
-#EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/f02567d620636b16.png" group-title="Movies: Russian",Indiyskoye Kino (1080p)
-https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/f02567d620636b16.png" group-title="Movies: Russian",Indiyskoye Kino (576p)
+http://188.113.190.12/329/index.m3u8
 #EXTINF:-1 tvg-id="IndywoodTV.in@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/b9933eca8c8476e6.png" group-title="Movies: English",Indywood TV (720p)
 https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
 #EXTINF:-1 tvg-id="KCM.sg@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/26fa19a97ac1a434.png" group-title="Movies: English",KCM
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 #EXTINF:-1 tvg-id="KidsMovieClub.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/25a06c09e93fa428.png" group-title="Movies: English",Kids Movie Club
 https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8
-#EXTINF:-1 tvg-id="KinoHit.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/444efc7c96cd4dc7.png" group-title="Movies: Russian",KinoHit (1080p)
-https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/3ff6a16c4f8ab11c.png" group-title="Movies: Russian",Kinoman (576p)
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 tvg-id="Kinomix.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/6165d735da923d8d.png" group-title="Movies: Russian",Kinomix (576p)
 http://93.170.254.17/Kinomiks/index.m3u8
-#EXTINF:-1 tvg-id="Kinopokaz.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/ede821d3932b083e.png" group-title="Movies: Russian",Kinopokaz (1080p)
-https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kinoseriya.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/f5d732b816249c5d.png" group-title="Movies: Russian",Kinoseriya (576p)
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="Kinosvidanie.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/f640fa3505eed3eb.png" group-title="Movies: Russian",Kinosvidanie (1080p)
-https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="MadeInHollywood.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/ae6c68aad8153793.png" group-title="Movies: English",Made In Hollywood (720p)
 https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnificentMoviesNetwork.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/81bb319a8b2b04cc.png" group-title="Movies: English",Magnificent Movies Network
@@ -231,8 +221,8 @@ https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
 https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetworkEast.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/578c588d4f329922.png" group-title="Movies: English",MyTime Movie Network East (1080p)
 https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/8206482cd6e57a59.png" group-title="Movies: Russian",Nashe Novoe Kino (1080p)
-https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/8206482cd6e57a59.png" group-title="Movies: Russian",Nashe Novoe Kino (576p)
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 tvg-id="NEWKMOVIES.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/a026aaac79b98f7e.png" group-title="Movies: English",NEW K.MOVIES (1080p)
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_id=newid_343&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="NollyAfrica.uk@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/55906741dfc63f79.png" group-title="Movies: English",Nolly Africa (1080p)
@@ -245,8 +235,6 @@ https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3u8
 https://jmp2.uk/plu-6728d30cdaad7f000881d979.m3u8
 #EXTINF:-1 tvg-id="NOST.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/efa7fdd1dd9a692f.png" group-title="Movies: English",NOST (720p)
 https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/c1cd0726f259effe.png" group-title="Movies: Russian",Novosilky TV (720p)
-https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/67161a8b0796cae6.png" group-title="Movies: English",OuterSphere (1080p)
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 #EXTINF:-1 tvg-id="ParamountMovieChannel.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/ef2e799b1af0f2a0.png" group-title="Movies: English",Paramount Movie Channel
@@ -359,16 +347,10 @@ https://jmp2.uk/plu-634f307c7a068e00072c9982.m3u8
 https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8
 #EXTINF:-1 tvg-id="RiahTV.us@HD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/5745dcb5416601dc.png" group-title="Movies: English",Riah TV (720p)
 https://tv.riahstudio.com/live.m3u8
-#EXTINF:-1 tvg-id="RodnoeKino.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/7bc3e992f68c2a16.png" group-title="Movies: Russian",Rodnoe Kino (1080p)
-https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Runtime.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/793f26639447e04e.png" group-title="Movies: English",Runtime (720p)
 https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8
 #EXTINF:-1 tvg-id="ScaresbyShudder.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/0978997bfed8684f.png" group-title="Movies: English",Scares by Shudder (1080p)
 https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="SkyShowtime1.ro@HD" tvg-logo="" group-title="Movies: English",SkyShowtime 1
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
-#EXTINF:-1 tvg-id="SkyShowtime2.ro@HD" tvg-logo="" group-title="Movies: English",SkyShowtime 2
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
 #EXTINF:-1 tvg-id="Smotrim100Gorkogo.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/feecf22ea2023a0e.png" group-title="Movies: Russian",Smotrim 100% Gorkogo (1080p)
 https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Klassika.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/7984afb9d94c4408.png" group-title="Movies: Russian",Smotrim 100% Klassika (1080p)
@@ -433,10 +415,6 @@ https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
 https://jmp2.uk/plu-62beb44e3afd120007915d1b.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ro@SD" tvg-logo="" group-title="Movies: English",Viasat Kino (Romania) (576i)
 http://91.235.165.117:8001/play/a055/index.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000action.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/40fc4fdbb012a786.png" group-title="Movies: Russian",viju TV1000 action (1080p)
-https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000russkoe.ru@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/20c92b4cdbf198e4.png" group-title="Movies: Russian",viju TV1000 russkoe (1080p)
-https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.ro@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/73393a2f249657fe.png" group-title="Movies: English",Warner TV (Romania) (576i)
 http://91.235.165.117:8001/play/a08h/index.m3u8
 #EXTINF:-1 tvg-id="WarnerTVAsia.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/73393a2f249657fe.png" group-title="Movies: English",Warner TV Asia (720p)

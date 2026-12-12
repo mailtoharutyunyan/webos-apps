@@ -61,7 +61,14 @@ for the current file name.
    and select **Install**.
 
 Tip: typing the address is easier from a phone with the keyboard of the
-**LG ThinQ** app.
+**LG ThinQ** app. On a rooted TV no typing is needed: this opens the dialog with the
+address filled in, and only **ADD REPOSITORY** is left to press:
+
+```sh
+ssh root@<TV_IP> "luna-send -n 1 luna://com.webos.applicationManager/launch '{\"id\":\"org.webosbrew.hbchannel\",\"params\":{\"launchMode\":\"addRepository\",\"url\":\"https://mailtoharutyunyan.github.io/webos-apps/hbrepo/apps.json\"}}'"
+```
+
+Removing or reinstalling Homebrew Channel (rooting does that) clears its list of repositories: add it again.
 
 ### 4. First start of Alik TV
 

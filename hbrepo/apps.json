@@ -59,6 +59,26 @@
       }
     },
     {
+      "id": "com.tikwok.tv.ezq",
+      "title": "TikWok TV",
+      "iconUri": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/icons/com.tikwok.tv.ezq.png",
+      "shortDescription": "TikTok viewer for the remote, with Armenian videos in For You by default.",
+      "manifest": {
+        "id": "com.tikwok.tv.ezq",
+        "version": "8.0.2",
+        "type": "web",
+        "title": "TikWok TV",
+        "iconUri": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/icons/com.tikwok.tv.ezq.png",
+        "rootRequired": false,
+        "ipkUrl": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/ipk/com.tikwok.tv.ezq_8.0.2_all.ipk",
+        "ipkHash": {
+          "sha256": "7e186cc9054ec686147526e18181680da689fc2344f3bf27c27e50905f867779"
+        },
+        "ipkSize": 902556,
+        "sourceUrl": "https://github.com/EZQ-ER/TikWok-TV"
+      }
+    },
+    {
       "id": "youtube.leanback.v4",
       "title": "YouTube",
       "iconUri": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/icons/youtube.leanback.v4.png",
@@ -83,6 +103,6 @@
     "page": 1,
     "count": 1,
     "maxPage": 1,
-    "itemsTotal": 4
+    "itemsTotal": 5
   }
 }

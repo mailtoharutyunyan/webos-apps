@@ -97,8 +97,6 @@ https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
 #EXTINF:-1 tvg-id="Bonanza.us@CA" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/de05f61ec39b430f.png" group-title="Movies: English",Bonanza CA
 https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
-#EXTINF:-1 tvg-id="BoxHits.vn@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/f83b802ec3fd9312.png" group-title="Movies: English",Box Hits (720p)
-http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 #EXTINF:-1 tvg-id="Charge.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/da5bd787683e626b.png" group-title="Movies: English",Charge! (1080p)
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 #EXTINF:-1 tvg-id="CINDIETV.br@HD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/ce9d263d35045393.png" group-title="Movies: English",CINDIE TV (1080p)
@@ -425,9 +423,17 @@ https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
 https://jmp2.uk/plu-62beb44e3afd120007915d1b.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ro@SD" tvg-logo="" group-title="Movies: English",Viasat Kino (Romania) (576i)
 http://91.235.165.117:8001/play/a055/index.m3u8
+#EXTINF:-1 tvg-id="ViasatKino.ua@SD" tvg-logo="" group-title="Movies: Russian",Viasat Kino (Ukraine)
+http://138.201.201.47/playlist.php?id=viasat_kino
+#EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/2d197f51da347682.png" group-title="Movies: Russian",Viasat Kino Action
+http://138.201.201.47/playlist.php?id=viasat_action
+#EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/0073d683852aabf8.png" group-title="Movies: Russian",Viasat Kino Comedy
+http://138.201.201.47/playlist.php?id=viasat_comedy
+#EXTINF:-1 tvg-id="ViasatKinoWorld.ua@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/57f56fabe905ae5a.png" group-title="Movies: Russian",Viasat Kino World
+http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 tvg-id="WarnerTV.ro@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/73393a2f249657fe.png" group-title="Movies: English",Warner TV (Romania) (576i)
 http://91.235.165.117:8001/play/a08h/index.m3u8
-#EXTINF:-1 tvg-id="WarnerTVAsia.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/73393a2f249657fe.png" group-title="Movies: English",Warner TV Asia (720p)
+#EXTINF:-1 tvg-id="WarnerTVAsia.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/f2bfb9b34f85ee4a.png" group-title="Movies: English",Warner TV Asia (720p)
 https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 #EXTINF:-1 tvg-id="WatchitScream.us@SD" tvg-logo="https://mailtoharutyunyan.github.io/webos-apps/playlists/logos/d0da996421f682f4.png" group-title="Movies: English",Watch it Scream! (720p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246

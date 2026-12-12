@@ -4,7 +4,7 @@ How this repository's TV (LG OLED55C1RLA, webOS 6.5.3, firmware 03.53.45) was ro
 2026-12-12, written so it can be done again from scratch, for example after a firmware update
 took root away.
 
-Root gives: no Developer Mode time limit, and apps that need root (Home Chooser, Home+,
+Root gives: no Developer Mode time limit, and apps that need root (Home Chooser, Home+, Aerial screensaver,
 Life's Good Without Spying, LG Input Hook, WireGuard, HyperHDR).
 
 Everything below runs from a Mac or Linux computer on the same network as the TV, with
@@ -109,6 +109,80 @@ Big posters in the Top Shelf need a free [TMDB](https://www.themoviedb.org/setti
 `luna-send -n 1 luna://com.github.pbalazaar.homeplus.service/tmdbSetup '{"key":"…"}'`.
 
 Back to LG's own Home: open Home Chooser and choose *LG Home (Fullscreen)*.
+
+### Other apps on this TV
+
+Installed 2026-12-12, each checked against the SHA-256 in its manifest:
+
+| App | Why | Source |
+|---|---|---|
+| YouTube Cobalt AdFree 2.1.0 | YouTube without ads; the web AdFree fails on webOS 6 | this repository (`apps/youtube-adfree`) |
+| Life's Good Without Spying 0.12.3 | stops LG ads, ACR, telemetry and voice capture | Homebrew Channel |
+| Aerial webOS screensaver 1.0.3 | Apple TV aerial videos as the screensaver | Homebrew Channel |
+| LG App Update Blocker 1.0.0 | installed, not armed (see below) | Homebrew Channel |
+
+Uninstall the official YouTube app before installing YouTube (same app id):
+
+```sh
+ssh root@<TV_IP> "luna-send -n 1 luna://com.webos.appInstallService/remove '{\"id\":\"youtube.leanback.v4\"}'"
+```
+
+Life's Good Without Spying, set up without the remote (ads, ACR, telemetry and LG dashboard
+blocked; SDP left open, because the LG Content Store needs it):
+
+```sh
+ssh root@<TV_IP> 'C=/media/developer/apps/usr/palm/applications/ooo.lew.lifesgoodwithoutspying/init/nospy-ctl.sh
+for k in domains.acr domains.smartad domains.telemetry domains.dashboard; do sh $C set $k on; done
+sh $C set domains.sdp off; sh $C enable'
+```
+
+It keeps the update-blocking lines Homebrew Channel puts in `/etc/hosts`. The remote's voice
+button stops working while `voice.stop` is on.
+
+Aerial screensaver (4K Dolby Vision source), the same as its **Enable** button:
+
+```sh
+ssh root@<TV_IP> 'A=/media/developer/apps/usr/palm/applications/org.rchalaaa.webos.custom-screensaver/assets
+sed -i "s/\"sourceType\": *\"[^\"]*\"/\"sourceType\": \"url-4K-HDR\"/; s/\"sourceTypeIndex\": *[0-9]*/\"sourceTypeIndex\": 4/" $A/settings.json
+sh $A/apply.sh && printf "%s\n" "#!/bin/sh" "sh $A/apply.sh" > /var/lib/webosbrew/init.d/50-custom-screensaver-aerial
+chmod +x /var/lib/webosbrew/init.d/50-custom-screensaver-aerial'
+```
+
+LG App Update Blocker's **Add update domains** blocks every `*.lgtvsdp.com` host, which also
+breaks the LG Content Store, so it is not used. When an app says it must be updated to start,
+clear LG's list of forced updates and restart the TV instead:
+
+```sh
+ssh root@<TV_IP> "luna-send -n 1 luna://org.webosbrew.appupdateblocker.service/clearUpdateInfo '{}'; reboot"
+```
+
+### Picture
+
+Filmmaker Mode for SDR and Cinema Home for Dolby Vision, for the apps and HDMI 1 to 4:
+
+```sh
+ssh root@<TV_IP> 'for i in default hdmi1 hdmi2 hdmi3 hdmi4; do
+  for p in sdr:filmMaker dolbyHdr:dolbyHdrCinemaBright; do
+    luna-send -n 1 luna://com.webos.settingsservice/setSystemSettings "{\"category\":\"picture\",\"dimension\":{\"input\":\"$i\",\"_3dStatus\":\"2d\",\"dynamicRange\":\"${p%%:*}\"},\"settings\":{\"pictureMode\":\"${p#*:}\"}}"
+  done
+done'
+```
+
+The HDR10 mode can't be set this way while no HDR video plays (`No matched extended item`):
+start an HDR video and pick **Cinema Home** with the remote.
+
+### Homebrew Channel repositories
+
+Removing or reinstalling Homebrew Channel (rooting does that) empties its list of repositories.
+Each of these opens the **Add repository** dialog with the address filled in:
+
+```sh
+for url in https://mailtoharutyunyan.github.io/webos-apps/hbrepo/apps.json; do
+  ssh root@<TV_IP> "luna-send -n 1 luna://com.webos.applicationManager/launch '{\"id\":\"org.webosbrew.hbchannel\",\"params\":{\"launchMode\":\"addRepository\",\"url\":\"$url\"}}'"
+done
+```
+
+Homebrew Channel loads the app list when it starts: close and open it after adding.
 
 ## If root is lost
 

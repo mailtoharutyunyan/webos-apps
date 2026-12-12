@@ -13,6 +13,8 @@ without root: Developer Mode is enough.
 
 ## Install on your TV
 
+Rooted TV, or rooting it again: see [ROOTING.md](ROOTING.md). Without root, follow the steps below.
+
 ### 1. Turn on Developer Mode
 
 1. Create a free account at [webostv.developer.lge.com](https://webostv.developer.lge.com)

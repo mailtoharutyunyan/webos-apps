@@ -9,7 +9,7 @@ without root: Developer Mode is enough.
 | Alik TV | `apps/alik-tv` | IPTV and film player for the remote: tiles with logos and TV guide, folders, own M3U links, 18+ PIN, RU / EN / HY |
 | TikWok TV | `apps/tikwok-tv` | [TikWok TV](https://github.com/EZQ-ER/TikWok-TV) TikTok viewer with Armenia as the default For You region |
 | Dev Mode Renew | `apps/devmode-renew` | Renews the Developer Mode session once a week, right on the TV |
-| YouTube | `apps/youtube-adfree` | [YouTube AdFree](https://github.com/webosbrew/youtube-webos) with the regular YouTube icon |
+| YouTube | `apps/youtube-adfree` | [YouTube Cobalt AdFree](https://github.com/RF1705/youtube-webos-cobalt-adfree): YouTube without ads, plays on webOS 6, unchanged mirror |
 
 ## Install on your TV
 

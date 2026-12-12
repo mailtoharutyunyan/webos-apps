@@ -1,4 +1,4 @@
 {
-  "description": "YouTube without ads, with SponsorBlock. Regular YouTube icon.",
-  "sourceUrl": "https://github.com/webosbrew/youtube-webos"
+  "description": "YouTube without ads, with SponsorBlock. Cobalt build that plays on webOS 6.",
+  "sourceUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree"
 }

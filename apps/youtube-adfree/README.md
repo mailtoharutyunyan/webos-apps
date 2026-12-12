@@ -1,10 +1,12 @@
-# YouTube AdFree with the YouTube icon
+# YouTube AdFree (Cobalt)
 
-A repackaged build of [YouTube AdFree](https://github.com/webosbrew/youtube-webos)
-v0.5.3 (GPL-3.0, source at that link). The only changes: the app icons, the
-splash and recents images are replaced with the regular YouTube play button
-(`tile.svg`, `wide.svg`, `play.svg`), and the title is "YouTube".
+An unchanged mirror of [YouTube Cobalt AdFree](https://github.com/RF1705/youtube-webos-cobalt-adfree)
+v2.1.0: YouTube without ads, with SponsorBlock, built on Cobalt (the engine of the official app).
 
-Uninstall the official YouTube app before installing it (same app id).
+Until December 2026 this folder rebuilt the web-based [YouTube AdFree](https://github.com/webosbrew/youtube-webos)
+0.5.3. On webOS 6 that one stops every video after a few seconds with a QR "Something went wrong"
+screen (webosbrew/youtube-webos#464, #480); the Cobalt build plays.
 
-Build and publish with `tools/release.sh youtube-adfree`.
+Uninstall the official YouTube app before installing it (same app id `youtube.leanback.v4`).
+
+Build and publish with `tools/release.sh youtube-adfree`. `tile.svg` is only used for the repository icon.

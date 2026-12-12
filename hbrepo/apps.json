@@ -80,22 +80,22 @@
     },
     {
       "id": "youtube.leanback.v4",
-      "title": "YouTube",
+      "title": "Youtube",
       "iconUri": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/icons/youtube.leanback.v4.png",
-      "shortDescription": "YouTube without ads, with SponsorBlock. Regular YouTube icon.",
+      "shortDescription": "YouTube without ads, with SponsorBlock. Cobalt build that plays on webOS 6.",
       "manifest": {
         "id": "youtube.leanback.v4",
-        "version": "0.5.3",
-        "type": "web",
-        "title": "YouTube",
+        "version": "2.1.0",
+        "type": "native",
+        "title": "Youtube",
         "iconUri": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/icons/youtube.leanback.v4.png",
         "rootRequired": false,
-        "ipkUrl": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/ipk/youtube.leanback.v4_0.5.3_all.ipk",
+        "ipkUrl": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/ipk/youtube.leanback.v4_2.1.0_all.ipk",
         "ipkHash": {
-          "sha256": "9f1e382e04e90b725767d0c7b00f567946b430bb5b3b3cf8f6017da933702d14"
+          "sha256": "e0ffecaa9f8b7ae06355d193e447fb7b94dcc6fcda1abe685babfe2aad048445"
         },
-        "ipkSize": 488116,
-        "sourceUrl": "https://github.com/webosbrew/youtube-webos"
+        "ipkSize": 14779696,
+        "sourceUrl": "https://github.com/RF1705/youtube-webos-cobalt-adfree"
       }
     }
   ],

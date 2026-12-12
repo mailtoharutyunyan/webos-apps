@@ -89,6 +89,15 @@ XMLTV of epg.it999.ru and matched by channel names (iptv-org alt names).
 `playlists/archive-films.m3u` lists the 300 most downloaded public-domain and
 Creative Commons feature films of the Internet Archive that have an MP4.
 
+## Updates of mirrored apps
+
+YouTube, Chromium and TikWok follow their upstream: `.github/workflows/update-apps.yml` runs
+`tools/update-upstreams.py` every day, and once an upstream release is 7 days old it pins the new
+version and sha256 in the app's `build.sh`, rebuilds it into `hbrepo/` and commits. Homebrew
+Channel then offers the update on the TV. A build that fails (for example TikWok's Armenia patch no
+longer matching a new `app.js`) stops that app's update and fails the run; nothing is published.
+Run it by hand with `python3 tools/update-upstreams.py --dry-run`.
+
 ## Releasing an app
 
 ```sh

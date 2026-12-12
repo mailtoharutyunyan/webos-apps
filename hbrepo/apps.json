@@ -20,6 +20,26 @@
       }
     },
     {
+      "id": "io.github.sarahahzub.chromium",
+      "title": "Chromium Browser",
+      "iconUri": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/icons/io.github.sarahahzub.chromium.png",
+      "shortDescription": "Chromium with the full Chrome interface, made for the TV. No root needed.",
+      "manifest": {
+        "id": "io.github.sarahahzub.chromium",
+        "version": "1.1.26",
+        "type": "native",
+        "title": "Chromium Browser",
+        "iconUri": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/icons/io.github.sarahahzub.chromium.png",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/mailtoharutyunyan/webos-apps/releases/download/chromium-1.1.26/io.github.sarahahzub.chromium_1.1.26_arm.ipk",
+        "ipkHash": {
+          "sha256": "613dced7405d2719acff841bb31634a1786f222d021b51f77d2fb085089b66a7"
+        },
+        "ipkSize": 118261746,
+        "sourceUrl": "https://github.com/sarahahzub/WebOS-Chromium"
+      }
+    },
+    {
       "id": "com.arayik.devrenew",
       "title": "Dev Mode Renew",
       "iconUri": "https://mailtoharutyunyan.github.io/webos-apps/hbrepo/icons/com.arayik.devrenew.png",
@@ -83,6 +103,6 @@
     "page": 1,
     "count": 1,
     "maxPage": 1,
-    "itemsTotal": 4
+    "itemsTotal": 5
   }
 }

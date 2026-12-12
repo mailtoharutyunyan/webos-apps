@@ -5,6 +5,7 @@ without root: Developer Mode is enough.
 
 | App | Folder | What it does |
 |---|---|---|
+| Chromium Browser | `apps/chromium` | [Chromium Browser](https://github.com/sarahahzub/WebOS-Chromium) with the full Chrome interface, unchanged mirror |
 | Alik TV | `apps/alik-tv` | IPTV and film player for the remote: tiles with logos and TV guide, folders, own M3U links, 18+ PIN, RU / EN / HY |
 | Dev Mode Renew | `apps/devmode-renew` | Renews the Developer Mode session once a week, right on the TV |
 | Qoder IPTV | `apps/qoder-iptv` | [Qoder IPTV](https://github.com/HCLGitHub/qoder-iptv) M3U/IPTV player, unchanged mirror |
@@ -94,6 +95,8 @@ update only when the version differs from the installed one.
 Create `apps/<name>/` with:
 
 - `build.sh <output-dir>`: writes the `.ipk` and an `icon.png` into the output folder
-- `hbrepo.json`: `{"description": "...", "sourceUrl": "..."}` (`sourceUrl` optional)
+- `hbrepo.json`: `{"description": "...", "sourceUrl": "..."}` (`sourceUrl` optional;
+  add `"ipkUrl": "..."` for an IPK over GitHub's 100 MB limit: upload it as a release asset of this
+  repository and point `ipkUrl` at it, see `apps/chromium/README.md`)
 
 Then run `tools/release.sh <name>`.

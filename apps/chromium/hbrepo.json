@@ -1,0 +1,5 @@
+{
+  "description": "Chromium with the full Chrome interface, made for the TV. No root needed.",
+  "sourceUrl": "https://github.com/sarahahzub/WebOS-Chromium",
+  "ipkUrl": "https://github.com/mailtoharutyunyan/webos-apps/releases/download/chromium-1.1.26/io.github.sarahahzub.chromium_1.1.26_arm.ipk"
+}

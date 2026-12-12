@@ -2,7 +2,10 @@
 
 Usage:
   python3 tools/publish-hbrepo.py --ipk <file> --icon <png> --description <text> \
-      [--source-url <url>]
+      [--source-url <url>] [--ipk-url <url>]
+
+--ipk-url points the repository at an IPK hosted elsewhere (for files over GitHub's
+100 MB limit): the IPK is then not copied into hbrepo/ipk/, only its sha256 is kept.
 """
 import argparse
 import hashlib
@@ -40,7 +43,7 @@ def appinfo_from_ipk(ipk_bytes):
     raise ValueError('No appinfo.json in the IPK')
 
 
-def publish(repo, base_url, ipk_path, icon_path, description, source_url):
+def publish(repo, base_url, ipk_path, icon_path, description, source_url, ipk_url=None):
     ipk = ipk_path.read_bytes()
     info = appinfo_from_ipk(ipk)
     app_id, version = info['id'], info['version']
@@ -50,7 +53,8 @@ def publish(repo, base_url, ipk_path, icon_path, description, source_url):
     (repo / 'icons').mkdir(exist_ok=True)
     for old in (repo / 'ipk').glob(f'{app_id}_*.ipk'):
         old.unlink()
-    (repo / 'ipk' / ipk_name).write_bytes(ipk)
+    if not ipk_url:
+        (repo / 'ipk' / ipk_name).write_bytes(ipk)
     shutil.copy(icon_path, repo / 'icons' / f'{app_id}.png')
 
     icon_url = f'{base_url}/icons/{app_id}.png'
@@ -61,7 +65,7 @@ def publish(repo, base_url, ipk_path, icon_path, description, source_url):
         'title': info['title'],
         'iconUri': icon_url,
         'rootRequired': False,
-        'ipkUrl': f'{base_url}/ipk/{ipk_name}',
+        'ipkUrl': ipk_url or f'{base_url}/ipk/{ipk_name}',
         'ipkHash': {'sha256': hashlib.sha256(ipk).hexdigest()},
         'ipkSize': len(ipk),
     }
@@ -90,8 +94,9 @@ def main():
     parser.add_argument('--icon', type=Path, required=True)
     parser.add_argument('--description', required=True)
     parser.add_argument('--source-url')
+    parser.add_argument('--ipk-url')
     args = parser.parse_args()
-    publish(REPO_DIR, BASE_URL, args.ipk, args.icon, args.description, args.source_url)
+    publish(REPO_DIR, BASE_URL, args.ipk, args.icon, args.description, args.source_url, args.ipk_url)
 
 
 if __name__ == '__main__':

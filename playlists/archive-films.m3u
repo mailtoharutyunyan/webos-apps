@@ -111,12 +111,16 @@ https://archive.org/download/MushAndMilk/MushnMilk_512kb.mp4
 https://archive.org/download/oliver_twist/oliver_twist_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/ParadiseCanyon" group-title="Films: 1930s",Paradise Canyon (1935)
 https://archive.org/download/ParadiseCanyon/ParadiseCanyon_512kb.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/phantom_ship" group-title="Films: 1930s",Phantom Ship   The (1936)
+https://archive.org/download/phantom_ship/phantom_ship_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/QuevivaMexico" group-title="Films: 1930s",Que Viva Mexico (1931)
 https://archive.org/download/QuevivaMexico/Que.viva.Mexico_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/reefer_madness1938" group-title="Films: 1930s",Reefer Madness (1938)
 https://archive.org/download/reefer_madness1938/reefer_madness1938_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/RidersofDestiny_" group-title="Films: 1930s",Riders of Destiny (1933)
 https://archive.org/download/RidersofDestiny_/RidersofDestiny_512kb.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Rocky_Mountain_Mystery_1935" group-title="Films: 1930s",Rocky Mountain Mystery (1935)
+https://archive.org/download/Rocky_Mountain_Mystery_1935/Rocky_Mountain_Mystery_1935.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/rogues_tavern" group-title="Films: 1930s",Rogue's Tavern (1936)
 https://archive.org/download/rogues_tavern/rogues_tavern_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Sabotage_1936" group-title="Films: 1930s",Sabotage (1936)
@@ -273,6 +277,8 @@ https://archive.org/download/cco_jackandthebeanstalk/ccoPublicDomainJack_and_the
 https://archive.org/download/jack_and_the_beanstalk_ipod/jackandthebeanstalk_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/JailBait" group-title="Films: 1950s",Jail Bait (1954)
 https://archive.org/download/JailBait/JailBait_512kb.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/kansascityconfidencial" group-title="Films: 1950s",Kansas City Confidential (1952)
+https://archive.org/download/kansascityconfidencial/kansascityconfidencial_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Killers_from_space" group-title="Films: 1950s",Killers From Space (1954)
 https://archive.org/download/Killers_from_space/Killers_from_space_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/OnlytheValaint" group-title="Films: 1950s",Only the Valiant (1951)
@@ -351,6 +357,8 @@ https://archive.org/download/TheOvertheHillGang/TheOvertheHillGang_512kb.mp4
 https://archive.org/download/Phantom_Planet/The_Phantom_Planet_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/SonofHerculesTheLandofDarkness" group-title="Films: 1960s",The Sons of Hercules: Land of Darkness (1963)
 https://archive.org/download/SonofHerculesTheLandofDarkness/SonofHerculesTheLandofDarkness_512kb.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/The_Wasp_Women" group-title="Films: 1960s",The Wasp Woman (1960)
+https://archive.org/download/The_Wasp_Women/The_Wasp_Women_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/VoyagetothePlanetofPrehistoricWomen" group-title="Films: 1960s",Voyage to the Planet of Prehistoric Women (1967)
 https://archive.org/download/VoyagetothePlanetofPrehistoricWomen/VoyagetothePlanetofPrehistoricWomen_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Apache_Blood" group-title="Films: 1970s",Apache Blood (1975)
@@ -387,8 +395,6 @@ https://archive.org/download/HighRisk/High_Risk_512kb.mp4
 https://archive.org/download/cco_virus/ccoPublicDomainVirus_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/panorama_ephemera2004" group-title="Films: 2000s",Panorama Ephemera (2004)
 https://archive.org/download/panorama_ephemera2004/panorama_ephemera_512kb.mp4
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/Reign_of_the_Fallen" group-title="Films: 2000s",Reign of the Fallen (2006)
-https://archive.org/download/Reign_of_the_Fallen/Reign_of_the_Fallen_sor3_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Sita_Sings_the_Blues" group-title="Films: 2000s",Sita Sings the Blues (2008)
 https://archive.org/download/Sita_Sings_the_Blues/Sita_Sings_the_Blues_DVD_NTSC4.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/StarWreckInThePirkining" group-title="Films: 2000s",Star Wreck: In the Pirkining (2005)

@@ -1,7 +1,7 @@
 name: Update apps
 
-# Mirrored apps (YouTube, Chromium, TikWok) follow their upstream's latest release
-# once it is 7 days old: see tools/update-upstreams.py.
+# Mirrored apps (YouTube, Chromium, TikWok) follow their upstream's newest release
+# that is at least 7 days old: see tools/update-upstreams.py.
 
 on:
   schedule:
@@ -28,6 +28,7 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get install -y --no-install-recommends librsvg2-bin
       - name: Update
+        shell: bash # adds pipefail: without it `| tee` hides a failed update
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -I tools/update-upstreams.py --min-age "${{ inputs.min_age || '7' }}" | tee update.log

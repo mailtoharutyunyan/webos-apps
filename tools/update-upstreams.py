@@ -1,22 +1,27 @@
-"""Updates the mirrored apps to their upstream's latest release, once that release is a week old.
+"""Updates the mirrored apps to their upstream's newest release that is at least a week old.
 
-For each app below: reads the upstream's latest (non-pre-)release on GitHub, and if its IPK has a
-newer version than the one pinned in apps/<app>/build.sh and was published at least --min-age days
-ago, downloads it, pins the new VERSION and SHA256 in build.sh and runs tools/release.sh <app>.
-Waiting a week keeps a broken release out: authors usually replace one within days.
+For each app below: reads the upstream's (non-pre-)releases on GitHub, takes the newest one whose IPK
+was published at least --min-age days ago, and if it is newer than the version pinned in
+apps/<app>/build.sh, downloads it, pins the new VERSION and SHA256 in build.sh and runs
+tools/release.sh <app>. Newer releases that are still too young don't hold it back: an upstream that
+releases more often than once a week would otherwise never be updated. The week leaves its author time
+to pull a broken release. If an update fails, the app's folder and hbrepo/ are put back as they were.
 
 Usage: python3 tools/update-upstreams.py [--min-age DAYS] [--dry-run] [app ...]
 Prints one line per app; exits 1 if an update failed (the others still run).
 Needs GITHUB_TOKEN (or GH_TOKEN) for the API rate limit; gh for the Chromium release asset.
 """
 import argparse
+import contextlib
 import datetime
 import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
 import urllib.request
 from pathlib import Path
 
@@ -49,21 +54,47 @@ def pinned(build_sh, name):
     return values[0]
 
 
-def latest_asset(repo, pattern):
-    release = api(f'repos/{repo}/releases/latest')
-    assets = [(a, re.fullmatch(pattern, a['name'])) for a in release['assets']]
-    assets = [(a, m) for a, m in assets if m]
-    if len(assets) != 1:
-        raise ValueError(f'{repo} {release["tag_name"]}: expected one asset matching {pattern}, found {len(assets)}')
-    asset, match = assets[0]
-    # The asset's own date: TikWok replaces the IPK under a fixed "Stable" release.
-    published = max(release['published_at'], asset['updated_at'])
-    return match.group(1), asset['browser_download_url'], datetime.datetime.fromisoformat(published.replace('Z', '+00:00'))
+def stable_releases(repo, pattern):
+    """Returns the upstream's releases as (version, IPK url, publication time), newest version first."""
+    releases = [r for r in api(f'repos/{repo}/releases?per_page=100') if not r['draft'] and not r['prerelease']]
+    if not releases:
+        raise ValueError(f'{repo} has no releases')
+    latest = max(releases, key=lambda r: r['published_at'])
+    found = []
+    for release in releases:
+        assets = [(a, re.fullmatch(pattern, a['name'])) for a in release['assets']]
+        assets = [(a, m) for a, m in assets if m]
+        if len(assets) != 1:
+            if release is latest:  # the IPK was renamed: report it, or updates would stop silently
+                raise ValueError(f'{repo} {release["tag_name"]}: expected one asset matching {pattern}, found {len(assets)}')
+            continue
+        asset, match = assets[0]
+        # The asset's own date: TikWok replaces the IPK under a fixed "Stable" release.
+        published = max(release['published_at'], asset['updated_at'])
+        found.append((match.group(1), asset['browser_download_url'],
+                      datetime.datetime.fromisoformat(published.replace('Z', '+00:00'))))
+    return sorted(found, key=lambda r: version_key(r[0]), reverse=True)
 
 
 def download(url):
     with urllib.request.urlopen(url, timeout=600) as response:
         return response.read()
+
+
+@contextlib.contextmanager
+def restored_on_failure(*folders):
+    """Puts the folders back as they were if the block fails, so half an update is never committed."""
+    with tempfile.TemporaryDirectory() as backup:
+        copies = [(folder, Path(backup) / str(i)) for i, folder in enumerate(folders)]
+        for folder, copy in copies:
+            shutil.copytree(folder, copy, symlinks=True)
+        try:
+            yield
+        except BaseException:
+            for folder, copy in copies:
+                shutil.rmtree(folder)
+                shutil.copytree(copy, folder, symlinks=True)
+            raise
 
 
 def update(app, version, url, dry_run):
@@ -73,7 +104,14 @@ def update(app, version, url, dry_run):
     sha256 = hashlib.sha256(download(url)).hexdigest()
     if dry_run:
         return f'would update {old} -> {version} (sha256 {sha256[:12]})'
+    with restored_on_failure(ROOT / 'apps' / app, ROOT / 'hbrepo'):
+        release(app, old, version, sha256)
+    return f'updated {old} -> {version}'
 
+
+def release(app, old, version, sha256):
+    build_path = ROOT / 'apps' / app / 'build.sh'
+    build_sh = build_path.read_text()
     build_sh = re.sub(r'^VERSION=\S+$', f'VERSION={version}', build_sh, flags=re.M)
     build_sh = re.sub(r'^SHA256=\S+$', f'SHA256={sha256}', build_sh, flags=re.M)
     build_path.write_text(build_sh)
@@ -92,7 +130,6 @@ def update(app, version, url, dry_run):
         ipks = sorted((ROOT / 'dist' / app).glob('*.ipk'))
         subprocess.run(['gh', 'release', 'create', tag, *map(str, ipks), '--title', f'{app} {version}',
                         '--notes', f'Unchanged mirror of https://github.com/{UPSTREAMS[app][0]}'], check=True, cwd=ROOT)
-    return f'updated {old} -> {version}'
 
 
 def main():
@@ -108,14 +145,17 @@ def main():
         try:
             repo, pattern = UPSTREAMS[app]
             current = pinned((ROOT / 'apps' / app / 'build.sh').read_text(), 'VERSION')
-            version, url, published = latest_asset(repo, pattern)
-            age = (now - published).total_seconds() / 86400
-            if version_key(version) <= version_key(current):
-                result = f'up to date ({current})'
-            elif age < args.min_age:
+            newer = [(version, url, (now - published).total_seconds() / 86400)
+                     for version, url, published in stable_releases(repo, pattern)
+                     if version_key(version) > version_key(current)]
+            ready = [(version, url) for version, url, age in newer if age >= args.min_age]
+            if ready:
+                result = update(app, *ready[0], args.dry_run)
+            elif newer:
+                version, _, age = max(newer, key=lambda r: r[2])
                 result = f'{version} is out, {age:.1f} of {args.min_age:g} days old: waiting'
             else:
-                result = update(app, version, url, args.dry_run)
+                result = f'up to date ({current})'
         except Exception as error:  # one app failing must not stop the others
             failed = True
             result = f'FAILED: {error}'

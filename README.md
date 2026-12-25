@@ -94,7 +94,8 @@ Creative Commons feature films of the Internet Archive that have an MP4.
 YouTube, Chromium and TikWok follow their upstream: `.github/workflows/update-apps.yml` runs
 `tools/update-upstreams.py` every day: it takes the newest upstream release that is at least 7 days
 old, pins its version and sha256 in the app's `build.sh`, rebuilds it into `hbrepo/` and commits. Homebrew
-Channel then offers the update on the TV. A build that fails (for example TikWok's Armenia patch no
+Channel then offers the update on the TV; a rooted TV can also install it by itself, see
+[Automatic updates](ROOTING.md#automatic-updates). A build that fails (for example TikWok's Armenia patch no
 longer matching a new `app.js`) stops that app's update and fails the run; nothing is published.
 Run it by hand with `python3 tools/update-upstreams.py --dry-run`.
 

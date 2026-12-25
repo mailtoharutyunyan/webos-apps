@@ -69,6 +69,23 @@ tools/tv-install.sh <TV_IP> path/to/app.ipk
 
 or from Homebrew Channel on the TV (this repository is added as in [README](README.md)).
 
+### Automatic updates
+
+Homebrew Channel never updates apps by itself. This makes the TV do it, without asking:
+
+```sh
+tools/tv-auto-update.sh <TV_IP>             # turn on; run it again after changing the script
+tools/tv-auto-update.sh <TV_IP> --log       # what was updated and what failed
+tools/tv-auto-update.sh <TV_IP> --remove    # turn off
+```
+
+Once a day the TV reads this repository's `hbrepo/apps.json` and installs newer versions of the apps it
+already has, through Homebrew Channel's own service, which checks the sha256. The app on the screen is
+left alone and tried again an hour later. Apps from other repositories (Home+ and the rest) are not touched.
+
+An update needs free space for the new version (Chromium: about 270 MB), and there is no way back to an
+older version except turning this off and installing the old IPK with `tools/tv-install.sh`.
+
 ### Launcher: Home+ + Home Chooser + LG Input Hook
 
 [Home+](https://github.com/pbalazaar/home-plus) is a tvOS-style home screen (Top Shelf, Control

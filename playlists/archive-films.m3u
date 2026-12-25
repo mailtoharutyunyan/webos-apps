@@ -185,6 +185,8 @@ https://archive.org/download/BloodontheSun/BloodontheSun_512kb.mp4
 https://archive.org/download/Bluebeard/Bluebeard_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/CaptainKidd_" group-title="Films: 1940s",Captain Kidd (1945)
 https://archive.org/download/CaptainKidd_/CaptainKidd_512kb.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/doa_1949" group-title="Films: 1940s",D.O.A. (1949)
+https://archive.org/download/doa_1949/doa_1949_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Detour" group-title="Films: 1940s",Detour (1945)
 https://archive.org/download/Detour/Detour_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/dick_tracy_detctive" group-title="Films: 1940s",Dick Tracy Detective (1945)
@@ -277,8 +279,6 @@ https://archive.org/download/cco_jackandthebeanstalk/ccoPublicDomainJack_and_the
 https://archive.org/download/jack_and_the_beanstalk_ipod/jackandthebeanstalk_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/JailBait" group-title="Films: 1950s",Jail Bait (1954)
 https://archive.org/download/JailBait/JailBait_512kb.mp4
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/kansascityconfidencial" group-title="Films: 1950s",Kansas City Confidential (1952)
-https://archive.org/download/kansascityconfidencial/kansascityconfidencial_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Killers_from_space" group-title="Films: 1950s",Killers From Space (1954)
 https://archive.org/download/Killers_from_space/Killers_from_space_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/OnlytheValaint" group-title="Films: 1950s",Only the Valiant (1951)
@@ -337,6 +337,8 @@ https://archive.org/download/FirstSpaceshipOnVenusMPEG/First_Spaceship_On_Venus_
 https://archive.org/download/cco__HerculesandtheCaptiveWomen/cco_herculesandthecaptivewomen_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Hercules_and_the_Tyrants_of_Babylon" group-title="Films: 1960s",Hercules and the Tyrants of Babylon (1964)
 https://archive.org/download/Hercules_and_the_Tyrants_of_Babylon/Hercules_and_the_Tyrants_of_Babylon_512kb.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/last_woman_on_earth1960" group-title="Films: 1960s",Last Woman On Earth (1960)
+https://archive.org/download/last_woman_on_earth1960/last_woman_on_earth1960_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/mclintok_widescreen" group-title="Films: 1960s",McLintock! (1963)
 https://archive.org/download/mclintok_widescreen/McLintock_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Night.Of.The.Living.Dead_1080p" group-title="Films: 1960s",Night of the Living Dead (1968)
@@ -421,8 +423,6 @@ https://archive.org/download/DoomsdayMachine1972/DoomsdayMachine1972_512kb.mp4
 https://archive.org/download/Fed_Up_Genetic_Engineering/VTS_01_3_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/FightingCaravans1931_368" group-title="Films: Other",Fighting Caravans (1931)
 https://archive.org/download/FightingCaravans1931_368/FightingCaravans1931_512kb.mp4
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/GonewiththeWest_201511" group-title="Films: Other",Gone with the West
-https://archive.org/download/GonewiththeWest_201511/GonewiththeWest.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/GreatExpectations1946" group-title="Films: Other",Great Expectations (1946)
 https://archive.org/download/GreatExpectations1946/GreatExpectations1946_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/InvasionOfTheBeeGirls" group-title="Films: Other",Invasion of the Bee girls
@@ -437,6 +437,8 @@ https://archive.org/download/new_adventures_of_tarzan/new_adventures_of_tarzan_5
 https://archive.org/download/PrisonersOfTheLostUniverse1983/PrisonersOfTheLostUniverse1983_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/publicmovies212" group-title="Films: Other",Public Domain Movies
 https://archive.org/download/publicmovies212/Popeye_Lets_Sing_Along_with_Popeye.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/SPIDERBABY1964_0" group-title="Films: Other",SPIDER BABY 1964
+https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/StarOdysseyitalianStarWars1979" group-title="Films: Other",Star Odyssey (Italian Star Wars) 1979
 https://archive.org/download/StarOdysseyitalianStarWars1979/STAR_ODYSSEY_1979-desktop_512kb.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/TheWildWomenOfWongoVideoQualityUpgrade" group-title="Films: Other",THE WILD WOMEN OF WONGO video quality upgrade.

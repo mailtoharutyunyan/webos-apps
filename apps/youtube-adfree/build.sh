@@ -5,8 +5,8 @@
 # Usage: apps/youtube-adfree/build.sh <output-dir>
 set -eu
 
-VERSION=2.1.0
-SHA256=e0ffecaa9f8b7ae06355d193e447fb7b94dcc6fcda1abe685babfe2aad048445
+VERSION=3.0.0
+SHA256=4162a80dcaec1d5dfe294b4e6f940163082f4124f6ebd893525f6fbc5706b481
 URL="https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/download/v$VERSION/youtube.leanback.v4_${VERSION}_arm.ipk"
 
 HERE="$(cd "$(dirname "$0")" && pwd)"

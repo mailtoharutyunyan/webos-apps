@@ -5,8 +5,8 @@
 # Usage: apps/chromium/build.sh <output-dir>
 set -eu
 
-VERSION=1.1.26
-SHA256=613dced7405d2719acff841bb31634a1786f222d021b51f77d2fb085089b66a7
+VERSION=1.1.38
+SHA256=4bb9dd9088d05ed9eee22ebe51a2ee01b7ff4df1b3b48692026b484403031b29
 URL="https://github.com/sarahahzub/WebOS-Chromium/releases/download/v$VERSION/io.github.sarahahzub.chromium_${VERSION}_arm.ipk"
 
 OUT="$(mkdir -p "$1" && cd "$1" && pwd)"
